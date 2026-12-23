@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Policies — Bangladesh e-Passport Portal concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@400;500;600&family=Tiro+Bangla&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#102C35;--green:#006A4E;--gold:#D9B46B;--surface:#F5F7F4;--border:#C3D0C9;--text-primary:#172B27;--text-secondary:#465B55;--focus:#1F5F8B}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--surface);color:var(--text-primary);font-family:'Anek Bangla','Hind Siliguri',sans-serif;font-size:1rem;line-height:1.65;min-height:100vh;display:flex;flex-direction:column}
+a{text-underline-offset:3px;text-decoration-thickness:1.5px}
+:where(a,button):focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+::selection{background:var(--gold);color:var(--ink)}
+.skip{position:absolute;left:8px;top:8px;z-index:50;padding:12px 16px;background:var(--green);color:#fff;border-radius:3px;transform:translateY(-200%)}
+.skip:focus{transform:none}
+header{background:var(--green);border-bottom:1px solid rgba(255,255,255,.2)}
+.bar{max-width:1200px;margin:0 auto;padding:12px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.brand{font-family:'Tiro Bangla',Georgia,serif;color:#fff;font-size:1.0625rem;line-height:1.3}
+.back{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;background:#fff;color:var(--ink);border:1px solid rgba(16,44,53,.22);border-radius:3px;font-weight:600;text-decoration:none}
+.back:hover{background:var(--surface)}
+main{flex:1;width:100%;max-width:1200px;margin:0 auto;padding:56px 24px 80px}
+h1{font-family:'Tiro Bangla',Georgia,serif;font-weight:400;font-size:clamp(2rem,4vw,3rem);line-height:1.2;margin:0 0 32px;color:var(--ink)}
+section{background:#fff;border:1px solid var(--border);border-top:2px solid var(--ink);padding:24px;margin:0 0 24px;max-width:840px}
+h2{font-family:'Tiro Bangla',Georgia,serif;font-weight:400;font-size:clamp(1.35rem,2vw,1.75rem);line-height:1.3;margin:0 0 12px;color:var(--ink)}
+p{margin:0;max-width:65ch;color:var(--text-secondary)}
+footer{background:var(--ink);color:#fff}
+.foot{max-width:1200px;margin:0 auto;padding:24px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.875rem}
+.foot a{color:#fff;display:inline-flex;align-items:center;min-height:44px}
+.foot p{color:rgba(255,255,255,.85);font-size:.875rem}
+@media(max-width:640px){main{padding:44px 20px 64px}.bar,.foot{padding-inline:20px}section{padding:20px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main-content">Skip to main content</a>
+<header>
+<div class="bar">
+<span class="brand">Bangladesh e-Passport Portal — design concept</span>
+<a class="back" href="desktop_homepage_redesigned/code.html">← Back to the portal</a>
+</div>
+</header>
+<main id="main-content">
+<h1>Policies</h1>
+<section id="privacy" aria-labelledby="privacy-h">
+<h2 id="privacy-h">Privacy</h2>
+<p>This concept collects and stores no personal data. Language choice stays in your browser. Official services are on epassport.gov.bd.</p>
+</section>
+<section id="accessibility" aria-labelledby="accessibility-h">
+<h2 id="accessibility-h">Accessibility</h2>
+<p>Aims for WCAG 2.1 AA: keyboard focus, text resizing, high contrast and two languages. Screen-reader testing is pending.</p>
+</section>
+<section id="terms" aria-labelledby="terms-h">
+<h2 id="terms-h">Terms of use</h2>
+<p>A design competition concept, not an official government service. Confirm all rules and fees on epassport.gov.bd.</p>
+</section>
+</main>
+<footer>
+<div class="foot">
+<p>Design concept only. Not an official government service.</p>
+<a href="https://www.epassport.gov.bd/">epassport.gov.bd ↗</a>
+</div>
+</footer>
+</body>
+</html>
